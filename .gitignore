@@ -1,0 +1,53 @@
+/target
+/classes
+/checkouts
+profiles.clj
+pom.xml
+pom.xml.asc
+*.jar
+*.class
+/.lein-*
+/.nrepl-port
+/.prepl-port
+.hgignore
+.hg/
+
+# Leiningen
+/target
+/classes
+/checkouts
+
+# nREPL
+.nrepl-port
+nrepl-port
+
+# Clojure / JVM
+*.class
+*.jar
+*.war
+*.ear
+
+# REPL / tooling
+.rebel_readline_history
+.cpcache
+
+# IDEs / editores
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# clj-kondo
+.clj-kondo/*
+
+# lsp
+.lsp/*
+
+CHANGELOG.md
+LICENSE
